@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy - Dicey Mage</title>
+<meta name="description" content="How Dicey Mage uses your data: the phone, online Duels, voice and text chat, Reports and ads.">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<div class="wrap">
+<nav class="top"><a class="name" href="../">Dicey Mage</a><a href="../support/">Support</a><a href="../privacy/">Privacy</a></nav>
+
+<h1>Privacy</h1>
+<p class="meta">Effective date: 2026-12-21</p>
+
+<p>Dicey Mage is a mobile game for Android and iPhone. It is made by <strong>WASP TECH SOLUTION INFORMATION TECHNOLOGY LLC</strong>, trading as WASP Tech Solution (&quot;we&quot;, &quot;us&quot;). This page says what data the game uses, what leaves your phone, and how long we keep it.</p>
+
+<div class="card">
+<p><strong>In short</strong></p>
+<ul>
+<li>There are no accounts and no sign-up. We do not ask for your name, email address or phone number.</li>
+<li>Your settings, Loadouts and progress stay on your phone.</li>
+<li>Online Duels run on a server in Frankfurt, Germany (European Union). Rooms are deleted when they close or after an hour without a change.</li>
+<li>Voice chat goes directly between the two phones and is never recorded.</li>
+<li>Ads come from Google AdMob. You can change your ad choices in the game.</li>
+</ul>
+</div>
+
+<h2>Who we are and how to contact us</h2>
+<p>WASP TECH SOLUTION INFORMATION TECHNOLOGY LLC, trading as WASP Tech Solution, <a href="https://wasp.ae">wasp.ae</a>. Write to <a href="mailto:contact@wasp.ae">contact@wasp.ae</a> about anything on this page.</p>
+
+<h2>1. Data kept on your phone</h2>
+<p>The game keeps the following on your phone in the app's own storage (Android SharedPreferences, iPhone UserDefaults). We cannot read it, and it is not sent to us, except as section 3 describes for an online Duel:</p>
+<ul>
+<li>your settings, including the language;</li>
+<li>the Loadout you picked for each Mage Type, your last Mage, Figure and Difficulty, and your Coins;</li>
+<li>during a Friend Duel, the details your phone needs to rejoin it if the app closes: the Room code, your seat token, and your Loadout and look;</li>
+<li>any Report you made that has not reached us yet (section 5).</li>
+</ul>
+
+<h2>2. Playing the Computer Mage</h2>
+<p>Duels against the Computer Mage are played on your phone and need no network connection. We receive no game data from them. Ads (section 6) can still be shown in them.</p>
+
+<h2>3. Online Duels (Friend Duel by code)</h2>
+<p>When you play online, your phone talks to our Duel server. The server runs on Supabase, in Frankfurt (eu-central-1). It keeps the following for as long as the Room lasts:</p>
+<ul>
+<li><strong>Room code:</strong> six characters that name a Room. The two players share it.</li>
+<li><strong>Seat token:</strong> a random secret for each player's seat, so the phone can rejoin the Duel after the app closes. The server never shows one player's token to the other.</li>
+<li><strong>Loadouts and look:</strong> the four Spells you picked for each Mage Type, the Cosmetics you wear, and the display name you chose (up to 16 characters).</li>
+<li><strong>Duel moves:</strong> each Action and Roll, and the events of the Duel, so both phones show the same Duel.</li>
+</ul>
+<p><strong>Text chat lines</strong> are passed to the other player. The server does not store them, except as part of a Report (section 5).</p>
+<p><strong>How long:</strong> a Room is deleted when it closes, or once it has not changed for about an hour. Nothing is kept after that.</p>
+<p>Like any web server, the Duel server sees the network address of the phone that sends each request. Supabase keeps standard technical logs under its own policies.</p>
+
+<h2>4. Voice chat</h2>
+<ul>
+<li>Voice goes directly from one phone to the other. We do not relay it, and we never record it.</li>
+<li>The microphone is used only after you turn voice on and allow the microphone. You can mute your own microphone or silence the other player at any time.</li>
+<li>To set up the direct connection, each phone contacts a free public STUN server (stun.l.google.com and stun.cloudflare.com) to learn its network address. Those servers can see your IP address. The connection offers pass through our Duel server and are not stored.</li>
+<li>Some networks do not allow a direct connection. Then voice does not connect, the game says so, and Text chat still works.</li>
+</ul>
+
+<h2>5. Reports</h2>
+<p>Text chat is not stored. If you report a player, the Report includes the text chat lines of that Duel, as they were typed and received, the Room code, which player was reported, whether voice was on, and whether you had blocked the player. A Report does not include voice.</p>
+<ul>
+<li>The owner reviews every Report personally. No Report leads to action without that review.</li>
+<li>Reports are kept for moderation for 90 days, then deleted.</li>
+</ul>
+<p>Blocking a player stops their chat for you straight away. Blocking does not send anything to us.</p>
+
+<h2>6. Ads (Google AdMob and UMP)</h2>
+<p>Dicey Mage shows ads from Google AdMob. The AdMob SDK can collect:</p>
+<ul>
+<li>your advertising ID, a resettable identifier on your phone;</li>
+<li>approximate location, worked out from your network address;</li>
+<li>how you interact with the app and its ads;</li>
+<li>diagnostic data, such as crash and performance reports.</li>
+</ul>
+<p>Google uses this to show ads and, where you allow it, personalised ads. In the European Economic Area, the United Kingdom and Switzerland, Google's User Messaging Platform (UMP) SDK asks for your consent before personalised ads are shown. You can accept, decline or manage your choices.</p>
+<ul>
+<li><strong>Change your choice:</strong> in the game's Settings, open <em>Privacy options</em>. You can withdraw consent there at any time.</li>
+<li><strong>On iPhone:</strong> the system asks whether the app may track you before personalised ads. You can change this in Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
+<li><strong>Your advertising ID:</strong> you can reset or delete it in your phone's privacy settings.</li>
+</ul>
+<p>Google's privacy policy is at <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
+
+<h2>7. Money and purchases</h2>
+<p>Dicey Mage does not take payments yet. You earn Coins in play and spend them in the Store. If we add purchases for money, the store (Google Play or Apple) takes the payment, and we will update this page.</p>
+
+<h2>8. What we do not do</h2>
+<ul>
+<li>We do not require an account, an email address or a phone number.</li>
+<li>We do not sell your personal information.</li>
+<li>We do not record voice chat.</li>
+</ul>
+
+<h2>9. Deleting your data</h2>
+<ul>
+<li><strong>On your phone:</strong> uninstalling Dicey Mage removes everything it keeps on the phone. To clear it without uninstalling, open your phone's Settings, then Apps, then Dicey Mage, then Storage, and choose Clear data (on iPhone, delete and reinstall the app).</li>
+<li><strong>Online Duels:</strong> Rooms are deleted when they close or after an hour without a change (section 3). We cannot link a Room to you.</li>
+<li><strong>Reports:</strong> write to <a href="mailto:contact@wasp.ae">contact@wasp.ae</a> with the Room code, and we will delete any Report we hold about you.</li>
+</ul>
+
+<h2>10. Children</h2>
+<p>Dicey Mage is not designed for children under 13. We do not knowingly collect personal information from children. If you believe a child under 13 has sent chat lines or a Report, write to <a href="mailto:contact@wasp.ae">contact@wasp.ae</a> and we will delete them.</p>
+
+<h2>11. Your rights</h2>
+<p>Depending on where you live (for example under the EU or UK GDPR), you can ask what data we hold about you, ask us to correct or delete it, or object to how we use it. Write to <a href="mailto:contact@wasp.ae">contact@wasp.ae</a>.</p>
+
+<h2>12. Changes</h2>
+<p>We will update this page when the game changes. The effective date at the top shows the latest version. If a change affects how your data is used, we will say so in the app or on this site before it applies.</p>
+</div>
+
+<footer class="site-foot">
+<a href="../"><img src="../assets/wasp-logo-horizontal.png" alt="WASP Tech Solution" width="180"></a>
+<p>by WASP Tech Solution</p>
+<p>&copy; 2026 WASP Tech Solution</p>
+<p><a href="../privacy/">Privacy</a> &middot; <a href="../support/">Support</a></p>
+</footer>
+</body>
+</html>
